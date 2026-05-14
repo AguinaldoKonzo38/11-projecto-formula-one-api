@@ -1,0 +1,17 @@
+{
+  "name": "11-projecto-formula-one-api",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "prebuild": "npm i",
+    "start:dev": "node --env-file=.env  src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "fastify": "^5.8.5"
+  }
+}
